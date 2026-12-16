@@ -743,6 +743,31 @@ textarea:focus {
   background: rgba(245, 158, 11, 0.03);
 }
 
+/* Force standard horizontal table layout for .data-table */
+.data-table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.data-table thead {
+  display: table-header-group;
+}
+
+.data-table tbody {
+  display: table-row-group;
+}
+
+.data-table tr {
+  display: table-row;
+}
+
+.data-table th,
+.data-table td {
+  display: table-cell;
+  vertical-align: middle;
+}
 
 /* ----------------------------------------------------------------------------
    1.8 FOOTER, LAYOUT HELPERS & UTILITIES
